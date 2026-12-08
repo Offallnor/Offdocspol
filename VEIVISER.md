@@ -129,15 +129,15 @@ Teksten fra PDF-en har et merke, `[Side N]`, der hver side begynner. Lenken til 
 | 2015 | Prop. 79 L (2014-2015) | Proposisjonen inneholder forslag til endringer i politiloven. Formålet med lovforslaget er å oppfylle kravet i Grunnloven § 101 tredje ledd om lovhjemmel for bruk av militær makt mot innbyggerne ved Forsvarets bistand ti | `dokumenter/proposisjoner/2015/80c8e711-prop-79-l-2014-2015.md` |
 | 2015 | Prop. 61 LS (2014-2015) | Regjeringens forslag til reform av politiet. Forslaget tar for seg politi- og lensmannsetatens struktur, oppgaveportefølje og ansvarsdeling og er samtidig en gjennomgang av ledelse og kultur i politiet. | `dokumenter/proposisjoner/2015/3c0ea855-prop-61-ls-2014-2015.md` |
 
-### Tildelingsbrev (158)
+### Tildelingsbrev (162)
 
 Mappe: `dokumenter/tildelingsbrev/<år>/`. Søk i `dokumenter.tsv` (kolonnen `mottakere`) for å finne brevene til én mottaker. Brev og tillegg per mottaker og budsjettår:
 
 | Mottaker | Brev | År |
 |---|---|---|
-| Politiet | 93 | 2020 (1), 2021 (20), 2022 (20), 2023 (14), 2024 (14), 2025 (14), 2026 (10) |
-| Politiets sikkerhetstjeneste | 22 | 2021 (5), 2022 (5), 2023 (4), 2024 (3), 2025 (4), 2026 (1) |
-| Riksadvokaten | 22 | 2021 (4), 2022 (4), 2023 (4), 2024 (5), 2025 (4), 2026 (1) |
+| Politiet | 94 | 2020 (1), 2021 (20), 2022 (20), 2023 (14), 2024 (14), 2025 (14), 2026 (11) |
+| Riksadvokaten | 24 | 2021 (4), 2022 (4), 2023 (4), 2024 (5), 2025 (4), 2026 (3) |
+| Politiets sikkerhetstjeneste | 23 | 2021 (5), 2022 (5), 2023 (4), 2024 (3), 2025 (4), 2026 (2) |
 | Spesialenheten for politisaker | 21 | 2021 (3), 2022 (4), 2023 (5), 2024 (3), 2025 (3), 2026 (3) |
 
 ### Veileder (7)
